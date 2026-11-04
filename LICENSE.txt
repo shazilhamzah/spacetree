@@ -1,0 +1,68 @@
+SPACETREE FREEWARE LICENCE
+Version 1.0
+
+Copyright (c) 2026 Shazil Hamzah (https://github.com/shazilhamzah). All rights reserved.
+
+SpaceTree is provided in compiled (binary) form only. The source code is
+proprietary and is not licensed to you. By downloading, installing or using
+SpaceTree (the "Software") you agree to these terms. If you do not agree,
+do not use the Software.
+
+1. GRANT
+   You may, free of charge, for personal, educational, internal business and
+   commercial use:
+   a. install and run the Software on any number of computers you own or
+      control; and
+   b. copy and redistribute the Software, but only in its original,
+      unmodified release package (the .zip file exactly as published at
+      https://github.com/shazilhamzah/spacetree/releases), together with this
+      licence, and without charging a fee for it.
+
+2. RESTRICTIONS
+   You may not, and may not allow anyone else to:
+   a. modify, adapt, translate or create derivative works of the Software;
+   b. reverse engineer, decompile, disassemble or otherwise attempt to derive
+      the source code of the Software, except to the extent that applicable
+      law expressly permits this despite this restriction;
+   c. remove or alter any copyright, trademark or licence notice;
+   d. sell, rent, lease, sublicense or charge for access to the Software, or
+      bundle it into a product or service you charge for;
+   e. use the Software's name, logo or branding to suggest that your own
+      product is made or endorsed by the author.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. The author retains all right, title
+   and interest in the Software, including all intellectual property rights.
+   No rights are granted except those expressly stated here.
+
+4. THIRD-PARTY COMPONENTS
+   The Software includes open-source components that are licensed under their
+   own terms. Their notices are listed in THIRD-PARTY-NOTICES.txt. Nothing in
+   this licence limits your rights under those licences.
+
+5. YOUR DATA
+   The Software operates locally. It does not collect telemetry, require an
+   account, or send your files, file names or scan results anywhere. It can
+   move files you select to the Windows Recycle Bin. You are responsible for
+   reviewing what you choose to clean up.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE AUTHOR BE
+   LIABLE FOR ANY CLAIM, DAMAGES (INCLUDING LOSS OF DATA OR FILES) OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+8. TERMINATION
+   This licence ends automatically if you breach it. On termination you must
+   stop using the Software and delete all copies.
+
+9. GENERAL
+   If any provision of this licence is unenforceable, the remainder stays in
+   effect. This is the entire agreement about the Software between you and the
+   author.
+
