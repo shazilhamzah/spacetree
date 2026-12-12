@@ -2,6 +2,14 @@
 
 All notable changes to SpaceTree releases. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.3.0] - 2026-12-12
+
+Select several items at once, with checkboxes.
+
+- Suggestions, Largest files and Duplicates have a **Select** button. In selection mode every row gets a checkbox, the column header's box selects everything shown, and a bar shows the count and size with **Add to review** and **Done**.
+- Ctrl+A turns selection mode on with everything shown selected; Ctrl-click or Shift-click on a second row turns it on too. Esc or Done leaves it, and it closes by itself after adding to the review list.
+- In Duplicates, selecting everything picks every copy except the newest in each group, so one copy always stays.
+
 ## [1.2.1] - 2026-12-12
 
 Clear answers when an item is too big for the Recycle Bin.
