@@ -2,6 +2,16 @@
 
 All notable changes to SpaceTree releases. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-12
+
+Clearer screens and labels.
+
+- Map labels that don't fit end in "…" and drop their size, instead of being cut off mid-word or mid-number.
+- Cleanup colouring shades everything inside a cleanup candidate as reclaimable (for example `deps` inside `target`).
+- The folder tree marks only folders with guidance; the top bar's buttons say what they do ("Search · Ctrl+K", a dropdown mark on the location button).
+- Duplicates, Changes and History explain themselves when empty, and Changes labels earlier scans by how long ago they were.
+- Fixed plurals ("7 entries", "2 copies") and tiny file-type shares now read "<0.1%".
+
 ## [1.1.0] - 2026-12-12
 
 Faster cleanup review and recycling.
