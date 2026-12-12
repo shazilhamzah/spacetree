@@ -2,6 +2,14 @@
 
 All notable changes to SpaceTree releases. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.2.1] - 2026-12-12
+
+Clear answers when an item is too big for the Recycle Bin.
+
+- Items larger than the Recycle Bin's size limit, or on a drive with the Recycle Bin turned off, are now turned away when you add them, with the sizes and what to do. Before, they failed at the last step with "Windows cannot recycle this item".
+- The recycle confirmation warns when a batch is bigger than the Recycle Bin, because Windows then permanently removes the oldest Recycle Bin items to make room.
+- If Windows still refuses at the last step, the message names the likely cause and confirms nothing was removed.
+
 ## [1.2.0] - 2026-12-12
 
 Clearer screens and labels.
